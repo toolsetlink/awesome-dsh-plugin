@@ -3,5 +3,5 @@ name: toolsetlink/dsh-hive
 category: ui
 icon: https://raw.githubusercontent.com/toolsetlink/dsh-hive/main/docs/icon.png
 description:
-  en: Hive Link shows the main session and its subagents as bees in a 3D garden, tracks tool calls and tasks, and replays recorded activity without running tools again.
-  zh: Hive Link 把主会话和子智能体变成 3D 蜂园里的蜂后与工蜂，实时展示工具调用和任务进度，支持从历史记录重放协作过程。
+  en: Hive Link shows live tasks and tool calls in a 3D bee garden and replays session history without running tools again.
+  zh: Hive Link 用 3D 蜂群展示主会话与子智能体的协作，实时跟踪工具调用和任务进度，支持从对话历史重放。
